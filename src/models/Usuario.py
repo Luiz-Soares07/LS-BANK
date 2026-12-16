@@ -11,5 +11,5 @@ class Usuario:
         
         self.nome = nome
         self.cpf = cpf
-        self.email = email
-        self.telefone
+        self.email = email,
+        self.telefone = telefone
